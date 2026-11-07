@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Phurinat Polasa. Trainer Nano, AI Engineer. Lugia, Palkia, Koraidon and Miraidon." width="100%" />
 
-<sub>KMUTT · SCBX R&amp;D · SCB · Bank of Thailand · NECTEC · AIAT</sub>
+<sub>KMUTT CPE, 4th year · SCBX R&amp;D · SCB · Bank of Thailand · NECTEC · AIAT</sub>
 
 <img src="assets/highlights.svg" alt="2 gold medals, APICTA 2025 first runner-up, 5 papers, a 300M Thai LLM pretrained from scratch" width="100%" />
 
