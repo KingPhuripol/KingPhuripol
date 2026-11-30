@@ -4,7 +4,7 @@
 
 <sub>KMUTT CPE, 4th year · SCBX R&amp;D · SCB · Bank of Thailand · NECTEC · AIAT</sub>
 
-<img src="assets/highlights.svg" alt="2 gold medals, APICTA 2025 first runner-up, 5 papers, a 300M Thai LLM pretrained from scratch" width="100%" />
+<img src="assets/highlights.svg" alt="2 gold medals, APICTA 2025 first runner-up, 7 papers, a 300M Thai LLM pretrained from scratch" width="100%" />
 
 <br/>
 
