@@ -19,8 +19,8 @@ My research is about systems that listen: pronunciation coaching for Thai learne
 Benchmark for Thai speech models that listen and talk at once. 555 test items on turn-taking, interruptions and role adherence.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/KingPhuripol/MedX-AI"><img src="assets/work/medx.png" alt="The same symptom in Thai, Italian and English becoming one structured record" width="100%"></a><br>
-<a href="https://github.com/KingPhuripol/MedX-AI"><b>MedX</b></a> · <a href="https://medx.areazeroai.com">demo</a><br>
+<img src="assets/work/medx.png" alt="The same symptom in Thai, Italian and English becoming one structured record" width="100%"><br>
+<b>MedX</b> · <a href="https://medx.areazeroai.com">demo</a><br>
 Multilingual clinical intake assistant. Team research prototype on synthetic data.
 </td>
 </tr>
