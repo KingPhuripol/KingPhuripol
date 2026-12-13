@@ -36,6 +36,13 @@ Decision-support prototype for B-mode liver ultrasound.
 Heart sound and ECG analysis with deep learning. Gold Medal at INOVA 2025, 1st Runner-Up at APICTA 2025.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KingPhuripol/WAYU"><img src="assets/work/wayu.png" alt="Illustration of two blowers switched on at the same moment: oxygen rises with the working one and keeps falling with the seized one" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/WAYU"><b>WAYU</b></a><br>
+Wastewater aeration control that checks the water responded to every command. Team research prototype, tested on simulated tanks.
+</td>
+</tr>
 </table>
 
 Also: a Thai language model of about 300M parameters, trained from scratch from tokenizer to pretraining.
