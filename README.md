@@ -11,26 +11,52 @@ My research is about systems that listen: pronunciation coaching for Thai learne
 
 ## Selected work
 
-| Project | What it is |
-| :-- | :-- |
-| **[Thai-Duplex-Bench](https://huggingface.co/datasets/Saltywan/Thai-Duplex-Bench)** | Benchmark for Thai full-duplex speech models. 555 test items on turn-taking, interruptions and role adherence. [Paper](https://doi.org/10.1109/jcsse68839.2026.11596692) |
-| **[MedX](https://github.com/KingPhuripol/MedX-AI)** | Multilingual clinical intake assistant in Thai, Italian and English. Team research prototype on synthetic data. [Demo](https://medx.areazeroai.com) |
-| **[SmartLiva](https://github.com/KingPhuripol/SmartMed-Smartliva)** | Decision-support prototype for B-mode liver ultrasound. |
-| **CardiacZ** | Heart sound and ECG analysis with deep learning. Gold Medal at INOVA 2025, 1st Runner-Up at APICTA 2025. |
-| **Thai language model** | A model of about 300M parameters trained from scratch, from tokenizer and data curation to pretraining. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/datasets/Saltywan/Thai-Duplex-Bench"><img src="assets/work/thai-duplex-bench.png" alt="Timeline of a user interrupting a speech system and the delay before it answers" width="100%"></a><br>
+<a href="https://huggingface.co/datasets/Saltywan/Thai-Duplex-Bench"><b>Thai-Duplex-Bench</b></a> · <a href="https://doi.org/10.1109/jcsse68839.2026.11596692">paper</a><br>
+Benchmark for Thai speech models that listen and talk at once. 555 test items on turn-taking, interruptions and role adherence.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KingPhuripol/MedX-AI"><img src="assets/work/medx.png" alt="The same symptom in Thai, Italian and English becoming one structured record" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/MedX-AI"><b>MedX</b></a> · <a href="https://medx.areazeroai.com">demo</a><br>
+Multilingual clinical intake assistant. Team research prototype on synthetic data.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KingPhuripol/SmartMed-Smartliva"><img src="assets/work/smartliva.png" alt="Illustration of an ultrasound view with the liver outlined" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/SmartMed-Smartliva"><b>SmartLiva</b></a><br>
+Decision-support prototype for B-mode liver ultrasound.
+</td>
+<td width="50%" valign="top">
+<img src="assets/work/cardiacz.png" alt="Illustration of an ECG trace aligned with heart sounds" width="100%"><br>
+<b>CardiacZ</b><br>
+Heart sound and ECG analysis with deep learning. Gold Medal at INOVA 2025, 1st Runner-Up at APICTA 2025.
+</td>
+</tr>
+</table>
+
+Also: a Thai language model of about 300M parameters, trained from scratch from tokenizer to pretraining.
 
 ## Publications
 
-**2026**
-- [From Read-Aloud Accuracy to Spontaneous Interaction: An L1-Aware Conversational AI Framework for Thai EFL Learning](https://doi.org/10.1007/s10758-026-10050-3). *Technology, Knowledge and Learning* (Springer). First author.
-- [PSC: Personalized Sentence-Level Pronunciation Coaching Framework for Thai EFL Learners](https://doi.org/10.1007/978-3-032-29744-0_31). AIED 2026. First author.
+Seven papers on speech technology and learning. First-author work:
+
+- [From Read-Aloud Accuracy to Spontaneous Interaction: An L1-Aware Conversational AI Framework for Thai EFL Learning](https://doi.org/10.1007/s10758-026-10050-3). *Technology, Knowledge and Learning* (Springer).
+- [PSC: Personalized Sentence-Level Pronunciation Coaching Framework for Thai EFL Learners](https://doi.org/10.1007/978-3-032-29744-0_31). AIED 2026.
+- [CHAI-Calibrated Hybrid Assessment for IELTS Speaking with Human-Referenced Validation](https://doi.org/10.1109/iSAI-NLP66160.2025.11320542). iSAI-NLP 2025.
+
+<details>
+<summary>Four more as co-author</summary>
+
 - [ENGFORTHAI+: Mitigating Morphological Omission with Static Visual Scaffolding and Adaptive Content Generation](https://library.apsce.net/index.php/ICLEA/article/view/6311). ICLEA 2026.
 - [Thai-Duplex-Bench: Evaluating Conversational Dynamics and Role Adherence in Thai Full-Duplex Speech Models](https://doi.org/10.1109/jcsse68839.2026.11596692). JCSSE 2026.
-
-**2025**
 - [An Online Mathematics Learning Platform for Thai Student Based on a 5-levels Math Problem Difficulty Model](https://doi.org/10.58459/icce.2025.6091). ICCE 2025.
-- [CHAI-Calibrated Hybrid Assessment for IELTS Speaking with Human-Referenced Validation](https://doi.org/10.1109/iSAI-NLP66160.2025.11320542). iSAI-NLP 2025. First author.
 - [Improve English Pronunciation at Sentence Level for Thai EFL Learners With Thai Automatic Speech Recognition Model](https://library.apsce.net/index.php/ICLEA/article/view/5514). ICLEA 2025.
+
+</details>
 
 ## Experience
 
