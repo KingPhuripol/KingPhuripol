@@ -26,8 +26,8 @@ Multilingual clinical intake assistant. Team research prototype on synthetic dat
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/KingPhuripol/SmartLiva"><img src="assets/work/smartliva.png" alt="Illustration of an ultrasound view with the liver outlined" width="100%"></a><br>
-<a href="https://github.com/KingPhuripol/SmartLiva"><b>SmartLiva</b></a><br>
+<a href="https://github.com/KingPhuripol/SmartMed-Smartliva"><img src="assets/work/smartliva.png" alt="Illustration of an ultrasound view with the liver outlined" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/SmartMed-Smartliva"><b>SmartLiva</b></a><br>
 Decision-support prototype for B-mode liver ultrasound.
 </td>
 <td width="50%" valign="top">
