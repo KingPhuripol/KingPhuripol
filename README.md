@@ -1,86 +1,56 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Phurinat Polasa" width="100%">
+</picture>
 
-<img src="assets/banner.svg" alt="Phurinat Polasa. Trainer Nano, AI Engineer. Lugia, Palkia, Koraidon and Miraidon." width="100%" />
+**AI engineer working on speech, Thai NLP and language models.** Co-founder and CTO of [Areazero.ai](https://areazeroai.com). Final-year Computer Engineering student at King Mongkut's University of Technology Thonburi (KMUTT), graduating in May 2027.
 
-<sub>KMUTT CPE, 4th year · SCBX R&amp;D · SCB · Bank of Thailand · NECTEC · AIAT</sub>
+My research is about systems that listen: pronunciation coaching for Thai learners, speaking assessment, and how to evaluate speech models that talk and listen at the same time.
 
-<img src="assets/highlights.svg" alt="2 gold medals, APICTA 2025 first runner-up, 7 papers, a 300M Thai LLM pretrained from scratch" width="100%" />
+[LinkedIn](https://www.linkedin.com/in/phurinat-polasa-526832305) · [Publications](#publications) · [Experience](#experience)
 
-<br/>
+## Selected work
 
-<h3>Research</h3>
+| Project | What it is |
+| :-- | :-- |
+| **[Thai-Duplex-Bench](https://huggingface.co/datasets/Saltywan/Thai-Duplex-Bench)** | Benchmark for Thai full-duplex speech models. 555 test items on turn-taking, interruptions and role adherence. [Paper](https://doi.org/10.1109/jcsse68839.2026.11596692) |
+| **[MedX](https://github.com/KingPhuripol/MedX-AI)** | Multilingual clinical intake assistant in Thai, Italian and English. Team research prototype on synthetic data. [Demo](https://medx.areazeroai.com) |
+| **[SmartLiva](https://github.com/KingPhuripol/SmartMed-Smartliva)** | Decision-support prototype for B-mode liver ultrasound. |
+| **CardiacZ** | Heart sound and ECG analysis with deep learning. Gold Medal at INOVA 2025, 1st Runner-Up at APICTA 2025. |
+| **Thai language model** | A model of about 300M parameters trained from scratch, from tokenizer and data curation to pretraining. |
 
-<table>
-<tr>
-<td align="center" width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/483.gif" height="96" alt="Dialga" /><br/>
-<b>Thai LLM from scratch</b><br/>
-~300M parameters · Thai BPE tokenizer<br/>
-data curation to pretraining
-</td>
-<td align="center" width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/648.gif" height="96" alt="Meloetta" /><br/>
-<b>Thai-Duplex-Bench</b><br/>
-Full-duplex spoken-dialogue evaluation<br/>
-JCSSE 2026 · 555 test items · on Hugging Face
-</td>
-</tr>
-</table>
+## Publications
 
-<h3>Legendary projects</h3>
+**2026**
+- [From Read-Aloud Accuracy to Spontaneous Interaction: An L1-Aware Conversational AI Framework for Thai EFL Learning](https://doi.org/10.1007/s10758-026-10050-3). *Technology, Knowledge and Learning* (Springer). First author.
+- [PSC: Personalized Sentence-Level Pronunciation Coaching Framework for Thai EFL Learners](https://doi.org/10.1007/978-3-032-29744-0_31). AIED 2026. First author.
+- [ENGFORTHAI+: Mitigating Morphological Omission with Static Visual Scaffolding and Adaptive Content Generation](https://library.apsce.net/index.php/ICLEA/article/view/6311). ICLEA 2026.
+- [Thai-Duplex-Bench: Evaluating Conversational Dynamics and Role Adherence in Thai Full-Duplex Speech Models](https://doi.org/10.1109/jcsse68839.2026.11596692). JCSSE 2026.
 
-<table>
-<tr>
-<td align="center" width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/492.gif" height="70" alt="Shaymin" /><br/>
-<b>MedX-AI</b><br/>
-Multilingual clinic intake<br/>
-<a href="https://github.com/KingPhuripol/MedX-AI">repo</a> · <a href="https://medx.areazeroai.com">demo</a>
-</td>
-<td align="center" width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/490.gif" height="70" alt="Manaphy" /><br/>
-<b>SmartLiva</b><br/>
-Liver ultrasound copilot<br/>
-<a href="https://github.com/KingPhuripol/SmartMed-Smartliva">repo</a>
-</td>
-<td align="center" width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/801.gif" height="90" alt="Magearna" /><br/>
-<b>SmartLab</b><br/>
-Blood-cell quality testing<br/>
-<a href="https://github.com/KingPhuripol/SmartLab-BloodCellQualityTesting">repo</a>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/384.gif" height="96" alt="Rayquaza" /><br/>
-<b>NPL Early Warning</b><br/>
-Auto-loan default radar<br/>
-<a href="https://github.com/KingPhuripol/NPL-Task">repo</a>
-</td>
-<td align="center" width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/493.gif" height="96" alt="Arceus" /><br/>
-<b>Equi</b><br/>
-Explainable credit scoring<br/>
-<a href="https://github.com/KingPhuripol/equi-credit-assessment">repo</a>
-</td>
-<td align="center" width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/385.gif" height="76" alt="Jirachi" /><br/>
-<b>ARCANUM</b><br/>
-Thai tarot with GPT-4o<br/>
-<a href="https://github.com/KingPhuripol/TarotAI">repo</a>
-</td>
-</tr>
-</table>
+**2025**
+- [An Online Mathematics Learning Platform for Thai Student Based on a 5-levels Math Problem Difficulty Model](https://doi.org/10.58459/icce.2025.6091). ICCE 2025.
+- [CHAI-Calibrated Hybrid Assessment for IELTS Speaking with Human-Referenced Validation](https://doi.org/10.1109/iSAI-NLP66160.2025.11320542). iSAI-NLP 2025. First author.
+- [Improve English Pronunciation at Sentence Level for Thai EFL Learners With Thai Automatic Speech Recognition Model](https://library.apsce.net/index.php/ICLEA/article/view/5514). ICLEA 2025.
 
-<h3>Moves I know</h3>
+## Experience
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,ts,js,c,cpp,nextjs,react,fastapi,docker,git,linux,figma&perline=14" alt="Python, PyTorch, TensorFlow, TypeScript, JavaScript, C, C++, Next.js, React, FastAPI, Docker, Git, Linux, Figma" />
+| Organization | Role | Dates |
+| :-: | :-- | :-- |
+| <img src="assets/logos/areazero.png" alt="Areazero.ai logo" width="150"> | **Areazero.ai**<br>Co-founder and CTO | Nov 2025 to present |
+| <img src="assets/logos/scbx.png" alt="SCBX logo" width="150"> | **SCBX**<br>R&D, agentic AI evaluation and AI governance | Aug to Dec 2026 |
+| <img src="assets/logos/aiat.png" alt="Artificial Intelligence Association of Thailand logo" width="150"> | **Artificial Intelligence Association of Thailand**<br>Academic Officer, AIAT Academy | Jul to Dec 2026 |
+| <img src="assets/logos/perceptra.png" alt="Perceptra logo" width="150"> | **Perceptra**<br>ML Engineer | Jun to Dec 2026 |
+| <img src="assets/logos/bot.png" alt="Bank of Thailand logo" width="150"> | **Bank of Thailand**<br>AI Engineer Intern, credit risk analytics | Jun to Aug 2026 |
+| <img src="assets/logos/scb.png" alt="Siam Commercial Bank logo" width="150"> | **Siam Commercial Bank**<br>AI Engineer, LLM fine-tuning and RAG | Aug 2025 to Jun 2026 |
+| <img src="assets/logos/nectec.png" alt="NECTEC logo" width="150"> | **NECTEC**<br>Student Researcher, Thai NLP and speech | Oct 2021 to Jun 2026 |
 
-<h3>Trainer stats</h3>
+## Awards
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=KingPhuripol&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=7FDBFF&icon_color=A78BFA&text_color=FFFFFF&bg_color=0B1026" alt="GitHub stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KingPhuripol&hide_border=true&layout=compact&count_private=true&title_color=7FDBFF&text_color=FFFFFF&bg_color=0B1026" alt="Top languages" />
+- Gold Medal, Super AI Engineer Season 5 (2025)
+- Gold Medal, INOVA 2025, Zagreb
+- 1st Runner-Up, APICTA Awards 2025, Kaohsiung
+- Petchra Pra Jom Klao Full-Merit Scholarship, KMUTT
 
-<img src="assets/footer.svg" alt="" width="100%" />
+## Tools
 
-</div>
+Python, PyTorch, FastAPI, TypeScript, React, Next.js, Docker
