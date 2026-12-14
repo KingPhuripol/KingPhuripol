@@ -42,6 +42,11 @@ Heart sound and ECG analysis with deep learning. Gold Medal at INOVA 2025, 1st R
 <a href="https://github.com/KingPhuripol/WAYU"><b>WAYU</b></a><br>
 Wastewater aeration control that checks the water responded to every command. Team research prototype, tested on simulated tanks.
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/KingPhuripol/PhatoX"><img src="assets/work/phatox.png" alt="Illustration of a tissue sample with three regions ranked for review, then a pathologist decides and the operating room sees the verdict" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/PhatoX"><b>PhatoX</b></a><br>
+Pathology review from a gross photo to a verdict the operating room can see. Team research prototype on public images, not a diagnostic device.
+</td>
 </tr>
 </table>
 
