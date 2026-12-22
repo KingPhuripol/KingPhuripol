@@ -38,7 +38,7 @@ Multilingual clinical intake assistant. Team research prototype on synthetic dat
 Decision-support prototype for B-mode liver ultrasound.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/KingPhuripol/CardiacZ"><img src="assets/work/cardiacz.png" alt="Illustration of an ECG trace aligned with heart sounds" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/CardiacZ"><img src="assets/work/cardiacz.png" alt="Illustration of two heartbeats with a murmur between the lub and the dub: the sound is screened, then a doctor decides" width="100%"></a><br>
 <a href="https://github.com/KingPhuripol/CardiacZ"><b>CardiacZ</b></a><br>
 Heart sound screening from one recording to a result a doctor can check. Research prototype, not a diagnostic device. Gold Medal at INOVA 2025, 1st Runner-Up at APICTA 2025.
 </td>
