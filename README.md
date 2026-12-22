@@ -31,9 +31,9 @@ Multilingual clinical intake assistant. Team research prototype on synthetic dat
 Decision-support prototype for B-mode liver ultrasound.
 </td>
 <td width="50%" valign="top">
-<img src="assets/work/cardiacz.png" alt="Illustration of an ECG trace aligned with heart sounds" width="100%"><br>
-<b>CardiacZ</b><br>
-Heart sound and ECG analysis with deep learning. Gold Medal at INOVA 2025, 1st Runner-Up at APICTA 2025.
+<a href="https://github.com/KingPhuripol/CardiacZ"><img src="assets/work/cardiacz.png" alt="Illustration of an ECG trace aligned with heart sounds" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/CardiacZ"><b>CardiacZ</b></a><br>
+Heart sound screening from one recording to a result a doctor can check. Research prototype, not a diagnostic device. Gold Medal at INOVA 2025, 1st Runner-Up at APICTA 2025.
 </td>
 </tr>
 <tr>
@@ -54,7 +54,7 @@ Also: a Thai language model of about 300M parameters, trained from scratch from 
 
 ## Publications
 
-Seven papers on speech technology and learning. First-author work:
+Seven papers on speech technology and learning, plus two preprints. First-author work:
 
 - [From Read-Aloud Accuracy to Spontaneous Interaction: An L1-Aware Conversational AI Framework for Thai EFL Learning](https://doi.org/10.1007/s10758-026-10050-3). *Technology, Knowledge and Learning* (Springer).
 - [PSC: Personalized Sentence-Level Pronunciation Coaching Framework for Thai EFL Learners](https://doi.org/10.1007/978-3-032-29744-0_31). AIED 2026.
@@ -70,6 +70,11 @@ Seven papers on speech technology and learning. First-author work:
 
 </details>
 
+Preprints (first author):
+
+- [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](https://arxiv.org/abs/2612.28904). arXiv, 2026.
+- [Teaching AI Agent to Play Poker Strategically Through Preference Optimization](https://arxiv.org/abs/2610.27028). arXiv, 2026.
+
 ## Experience
 
 | Organization | Role | Dates |
@@ -77,17 +82,35 @@ Seven papers on speech technology and learning. First-author work:
 | <img src="assets/logos/areazero.png" alt="Areazero.ai logo" width="150"> | **Areazero.ai**<br>Co-founder and CTO | Nov 2025 to present |
 | <img src="assets/logos/scbx.png" alt="SCBX logo" width="150"> | **SCBX**<br>R&D, agentic AI evaluation and AI governance | Aug to Dec 2026 |
 | <img src="assets/logos/aiat.png" alt="Artificial Intelligence Association of Thailand logo" width="150"> | **Artificial Intelligence Association of Thailand**<br>Academic Officer, AIAT Academy | Jul to Dec 2026 |
-| <img src="assets/logos/perceptra.png" alt="Perceptra logo" width="150"> | **Perceptra**<br>ML Engineer | Jun to Dec 2026 |
+| <img src="assets/logos/perceptra.png" alt="Perceptra logo" width="150"> | **Perceptra**<br>ML Engineer Intern | Jun to Dec 2026 |
 | <img src="assets/logos/bot.png" alt="Bank of Thailand logo" width="150"> | **Bank of Thailand**<br>AI Engineer Intern, credit risk analytics | Jun to Aug 2026 |
 | <img src="assets/logos/scb.png" alt="Siam Commercial Bank logo" width="150"> | **Siam Commercial Bank**<br>AI Engineer, LLM fine-tuning and RAG | Aug 2025 to Jun 2026 |
+|  | **DeepCapital**<br>AI Engineer, poker decision engine (Super AI Engineer Season 5) | Jul to Sep 2025 |
 | <img src="assets/logos/nectec.png" alt="NECTEC logo" width="150"> | **NECTEC**<br>Student Researcher, Thai NLP and speech | Oct 2021 to Jun 2026 |
 
 ## Awards
 
+Competitions and papers:
+
+- 1st Place, Health and Medicine, I-New Gen Award 2026, for SmartLiva
+- 3rd Place, I-New Gen Award 2026, for LŌNG
+- 1st Runner-Up, APICTA Awards 2025, Kaohsiung, for CardiacZ
+- Best Paper, IINAE Workshop at iSAI-NLP 2025, for CHAI
 - Gold Medal, Super AI Engineer Season 5 (2025)
-- Gold Medal, INOVA 2025, Zagreb
-- 1st Runner-Up, APICTA Awards 2025, Kaohsiung
-- Petchra Pra Jom Klao Full-Merit Scholarship, KMUTT
+- Runner-Up, Thailand ICT Awards (TICTA) 2025, Tertiary Student, for CardiacZ
+- Gold Medal, I-New Gen Award 2025, for PAIMAI
+- Runner-Up, Thailand ICT Awards (TICTA) 2024, Tertiary Student, for zero-shot AI-generated text detection in Thai
+
+International invention shows, team entries with KMUTT Smart Lab:
+
+- Saudi Arabia Special Award and NRCT Special Award, Seoul International Invention Fair 2026, for PhatoX
+- Gold Medal, Kaohsiung International Invention and Design Expo 2026, for StethoX
+- Silver Medal, Asia Exhibition of Innovations and Inventions 2026, Hong Kong, for REARLI
+- Gold Medal and NRCT Special Award, International Exhibition of Inventions 2026, Guangzhou, for OASIS
+- Gold Medals for SmartLiva, AXIA and PICHA, China (Shanghai) International Invention and Innovation Expo 2026
+- Gold Medal and Certificate of Excellence, INOVA 2025, Zagreb, for CardiacZ
+
+Scholarship: Petchra Pra Jom Klao Full-Merit Scholarship, KMUTT
 
 ## Tools
 
