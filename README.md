@@ -13,6 +13,13 @@ My research is about systems that listen: pronunciation coaching for Thai learne
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/KingPhuripol/chaophraya-asr"><img src="assets/work/chaophraya-asr.png" alt="Illustration of a speech waveform becoming a written sentence that mixes Thai and English" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/chaophraya-asr"><b>Chao Phraya ASR</b></a> · <a href="https://arxiv.org/abs/2612.28904">paper</a> · <a href="https://huggingface.co/Mahasamut-Lab/chaophraya-asr-th-large">model</a><br>
+Open Thai and Isan speech recognition trained on public data. Third among 32 open models on the Thai ASR Leaderboard, 16 December 2026. Team work with Mahasamut Lab.
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://huggingface.co/datasets/Saltywan/Thai-Duplex-Bench"><img src="assets/work/thai-duplex-bench.png" alt="Timeline of a user interrupting a speech system and the delay before it answers" width="100%"></a><br>
 <a href="https://huggingface.co/datasets/Saltywan/Thai-Duplex-Bench"><b>Thai-Duplex-Bench</b></a> · <a href="https://doi.org/10.1109/jcsse68839.2026.11596692">paper</a><br>
@@ -72,7 +79,7 @@ Seven papers on speech technology and learning, plus two preprints. First-author
 
 Preprints (first author):
 
-- [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](https://arxiv.org/abs/2612.28904). arXiv, 2026.
+- [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](https://arxiv.org/abs/2612.28904). arXiv, 2026. [Project page](https://github.com/KingPhuripol/chaophraya-asr).
 - [Teaching AI Agent to Play Poker Strategically Through Preference Optimization](https://arxiv.org/abs/2610.27028). arXiv, 2026.
 
 ## Experience
