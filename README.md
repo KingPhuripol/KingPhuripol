@@ -85,7 +85,7 @@ Preprints (first author):
 | <img src="assets/logos/perceptra.png" alt="Perceptra logo" width="150"> | **Perceptra**<br>ML Engineer Intern | Jun to Dec 2026 |
 | <img src="assets/logos/bot.png" alt="Bank of Thailand logo" width="150"> | **Bank of Thailand**<br>AI Engineer Intern, credit risk analytics | Jun to Aug 2026 |
 | <img src="assets/logos/scb.png" alt="Siam Commercial Bank logo" width="150"> | **Siam Commercial Bank**<br>AI Engineer, LLM fine-tuning and RAG | Aug 2025 to Jun 2026 |
-|  | **DeepCapital**<br>AI Engineer, poker decision engine (Super AI Engineer Season 5) | Jul to Sep 2025 |
+| <img src="assets/logos/deepcapital.png" alt="DeepCapital logo" width="150"> | **DeepCapital**<br>AI Engineer, poker decision engine (Super AI Engineer Season 5) | Jul to Sep 2025 |
 | <img src="assets/logos/nectec.png" alt="NECTEC logo" width="150"> | **NECTEC**<br>Student Researcher, Thai NLP and speech | Oct 2021 to Jun 2026 |
 
 ## Awards
