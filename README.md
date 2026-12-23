@@ -55,6 +55,13 @@ Wastewater aeration control that checks the water responded to every command. Te
 Pathology review from a gross photo to a verdict the operating room can see. Team research prototype on public images, not a diagnostic device.
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/KingPhuripol/REARLI"><img src="assets/work/rearli.png" alt="Illustration of a phone camera looking behind a person: it warns about someone walking toward them and stays quiet about someone passing by" width="100%"></a><br>
+<a href="https://github.com/KingPhuripol/REARLI"><b>REARLI</b></a><br>
+iPhone app that warns people with low vision when someone approaches from behind. Team research prototype, tested in simulation, not a safety device. Silver Medal at AEII 2026, Hong Kong.
+</td>
+</tr>
 </table>
 
 Also: a Thai language model of about 300M parameters, trained from scratch from tokenizer to pretraining.
