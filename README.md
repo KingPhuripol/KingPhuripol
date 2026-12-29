@@ -68,10 +68,11 @@ Also: a Thai language model of about 300M parameters, trained from scratch from 
 
 ## Publications
 
-Seven papers on speech technology and learning, plus two preprints. First-author work:
+Eight papers, mostly on speech technology and learning, plus two preprints. First-author work:
 
 - [From Read-Aloud Accuracy to Spontaneous Interaction: An L1-Aware Conversational AI Framework for Thai EFL Learning](https://doi.org/10.1007/s10758-026-10050-3). *Technology, Knowledge and Learning* (Springer).
 - [PSC: Personalized Sentence-Level Pronunciation Coaching Framework for Thai EFL Learners](https://doi.org/10.1007/978-3-032-29744-0_31). AIED 2026.
+- [Teaching AI Agent to Play Poker Strategically Through Preference Optimization](https://arxiv.org/abs/2610.27028). iSAI-NLP 2026, Student Research Workshop.
 - [CHAI-Calibrated Hybrid Assessment for IELTS Speaking with Human-Referenced Validation](https://doi.org/10.1109/iSAI-NLP66160.2025.11320542). iSAI-NLP 2025.
 
 <details>
@@ -87,7 +88,7 @@ Seven papers on speech technology and learning, plus two preprints. First-author
 Preprints (first author):
 
 - [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](https://arxiv.org/abs/2612.28904). arXiv, 2026. [Project page](https://github.com/KingPhuripol/chaophraya-asr).
-- [Teaching AI Agent to Play Poker Strategically Through Preference Optimization](https://arxiv.org/abs/2610.27028). arXiv, 2026.
+- [Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model](https://arxiv.org/abs/2612.39360). arXiv, 2026. [Model](https://huggingface.co/Mahasamut-Lab/inthanon-ocr-th).
 
 ## Experience
 
