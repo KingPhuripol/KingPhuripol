@@ -7,7 +7,7 @@
 
 My research is about systems that listen: pronunciation coaching for Thai learners, speaking assessment, and how to evaluate speech models that talk and listen at the same time.
 
-[LinkedIn](https://www.linkedin.com/in/phurinat-polasa-526832305) · [Publications](#publications) · [Experience](#experience)
+[LinkedIn](https://www.linkedin.com/in/phurinat-polasa-526832305) · [Google Scholar](https://scholar.google.com/citations?user=GUIwCFwAAAAJ) · [Publications](#publications) · [Experience](#experience)
 
 ## Selected work
 
